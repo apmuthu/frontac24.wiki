@@ -1,0 +1,14 @@
+FA 2.4 Usage Screenshots
+========================
+
+![Login](https://github.com/apmuthu/frontac24/wiki/images/usage_screenshots/FA24_Usage_001_Login.png)
+![Sales](https://github.com/apmuthu/frontac24/wiki/images/usage_screenshots/FA24_Usage_002_Sales.png)
+![Purchases](https://github.com/apmuthu/frontac24/wiki/images/usage_screenshots/FA24_Usage_003_Purchases.png)
+![Items and Inventory](https://github.com/apmuthu/frontac24/wiki/images/usage_screenshots/FA24_Usage_004_Inventory.png)
+![Manufacturing](https://github.com/apmuthu/frontac24/wiki/images/usage_screenshots/FA24_Usage_005_Manufacturing.png)
+![Dimensions](https://github.com/apmuthu/frontac24/wiki/images/usage_screenshots/FA24_Usage_006_Dimensions.png)
+![Banking and GL](https://github.com/apmuthu/frontac24/wiki/images/usage_screenshots/FA24_Usage_007_BankingGL.png)
+![Setup](https://github.com/apmuthu/frontac24/wiki/images/usage_screenshots/FA24_Usage_008_Setup.png)
+![Setup => Software Upgrade](https://github.com/apmuthu/frontac24/wiki/images/usage_screenshots/FA24_Usage_008a_Setup_SoftwareUpgrade.png)
+![Setup -> Software Upgraded](https://github.com/apmuthu/frontac24/wiki/images/usage_screenshots/FA24_Usage_008b_Setup_SoftwareUpgraded.png)
+
