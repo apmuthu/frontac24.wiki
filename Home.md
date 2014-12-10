@@ -8,3 +8,4 @@ The FrontAccounting v2.4 wiki!
 ![Choose Company Parameters](https://github.com/apmuthu/frontac24/wiki/images/install_screenshots/FA24_install_003.png)
 ![Install Complete](https://github.com/apmuthu/frontac24/wiki/images/install_screenshots/FA24_install_004.png)
 
+## [[FAUsagePix|FA v2.4 Install Screenshots]]
