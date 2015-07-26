@@ -10,5 +10,6 @@ FA 2.4 Usage Screenshots
 ![Banking and GL](https://github.com/apmuthu/frontac24/wiki/images/usage_screenshots/FA24_Usage_007_BankingGL.png)
 ![Setup](https://github.com/apmuthu/frontac24/wiki/images/usage_screenshots/FA24_Usage_008_Setup.png)
 ![Setup => Software Upgrade](https://github.com/apmuthu/frontac24/wiki/images/usage_screenshots/FA24_Usage_008a_Setup_SoftwareUpgrade.png)
-![Setup => Software Upgraded](https://github.com/apmuthu/frontac24/wiki/images/usage_screenshots/FA24_Usage_008b_Setup_SoftwareUpgraded.png)
+![Setup => Display Setup](https://github.com/apmuthu/frontac24/wiki/images/usage_screenshots/FA24_Usage_008b_Setup_DisplaySetup.png)
+![Setup => Company Setup](https://github.com/apmuthu/frontac24/wiki/images/usage_screenshots/FA24_Usage_008c_Setup_CompanySetup.png)
 
