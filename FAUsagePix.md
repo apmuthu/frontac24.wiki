@@ -13,3 +13,8 @@ FA 2.4 Usage Screenshots
 ![Setup => Display Setup](https://github.com/apmuthu/frontac24/wiki/images/usage_screenshots/FA24_Usage_008b_Setup_DisplaySetup.png)
 ![Setup => Company Setup](https://github.com/apmuthu/frontac24/wiki/images/usage_screenshots/FA24_Usage_008c_Setup_CompanySetup.png)
 
+## FA 2.4 Password Reset Feature
+To enable this feature, set the <b>config.php</b> variable <b>$allow_password_reset</b> to <b>true</b>.
+
+![Login](https://github.com/apmuthu/frontac24/wiki/images/usage_screenshots/FA24_Usage_001a_Login_PwdReset.png)
+![Login](https://github.com/apmuthu/frontac24/wiki/images/usage_screenshots/FA24_Usage_001b_PwdReset_Form.png)
