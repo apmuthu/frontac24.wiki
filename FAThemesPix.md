@@ -2,16 +2,22 @@
 
 ## Standard Themes pre-installed in FA
 ### Default
-* [Menu](https://github.com/apmuthu/frontac24/wiki/images/theme_screenshots/FA_Theme_Default.png)
-* [Form](https://github.com/apmuthu/frontac24/wiki/images/theme_screenshots/FA_Theme_Default_Form.png)
+* [Sales](https://github.com/apmuthu/frontac24/wiki/images/theme_screenshots/sales_24.png)
+* [Purchases](https://github.com/apmuthu/frontac24/wiki/images/theme_screenshots/purchases_24.png)
+* [Items and Inventory](https://github.com/apmuthu/frontac24/wiki/images/theme_screenshots/items_24.png)
+* [Manufacturing](https://github.com/apmuthu/frontac24/wiki/images/theme_screenshots/manufacturing_24.png)
+* [Fixed Assets](https://github.com/apmuthu/frontac24/wiki/images/theme_screenshots/fixed_assets_24.png)
+* [Dimensions](https://github.com/apmuthu/frontac24/wiki/images/theme_screenshots/dimensions_24.png)
+* [Banking and General Ledger](https://github.com/apmuthu/frontac24/wiki/images/theme_screenshots/banking_gl_24.png)
+* [Setup](https://github.com/apmuthu/frontac24/wiki/images/theme_screenshots/setup_24.png)
+* [Bank Accounts](https://github.com/apmuthu/frontac24/wiki/images/theme_screenshots/BankAccounts_24.png)
+* [System and General GL Setup](https://github.com/apmuthu/frontac24/wiki/images/theme_screenshots/SysGenGLSetup_24.png)
 
-### Aqua
-* [Menu](https://github.com/apmuthu/frontac24/wiki/images/theme_screenshots/FA_Theme_Aqua.png)
-* [Form](https://github.com/apmuthu/frontac24/wiki/images/theme_screenshots/FA_Theme_Aqua_Form.png)
+### Canvas
+* [Setup](https://github.com/apmuthu/frontac24/wiki/images/theme_screenshots/setup_canvas_theme_24.png)
 
-### Cool
-* [Menu](https://github.com/apmuthu/frontac24/wiki/images/theme_screenshots/FA_Theme_Cool.png)
-* [Form](https://github.com/apmuthu/frontac24/wiki/images/theme_screenshots/FA_Theme_Cool_Form.png)
+### Dropdown
+* [Setup](https://github.com/apmuthu/frontac24/wiki/images/theme_screenshots/setup_dropdown_theme_24.png)
 
 ## Themes from FA 2.4 Repo
 ### Anterp
