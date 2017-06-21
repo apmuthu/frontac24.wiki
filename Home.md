@@ -10,5 +10,6 @@ Repos
 =====
 
 * [Project Home Page](http://www.frontaccounting.com/)
-* [Primary SourceForge Mercurial (Hg) Repo](http://sourceforge.net/p/frontaccounting/mercurial/ci/unstable/tree/)
-
+* [Primary SourceForge Git Repo](https://sourceforge.net/p/frontaccounting/git/commit_browser)
+* [Unofficial 2.4.x repo](https://github.com/apmuthu/frontac24)
+* [Unofficial 2.4.x extensions repo](https://github.com/apmuthu/FA24extensions)
