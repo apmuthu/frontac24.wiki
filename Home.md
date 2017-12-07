@@ -5,6 +5,7 @@ The FrontAccounting v2.4 wiki!
 * [[FA v2.4 Usage Screenshots|FAUsagePix]]
 * [[FA v2.4 Extensions Screenshots|FAExtensionsPix]]
 * [[FA v2.4 Themes Screenshots|FAThemesPix]]
+The above have been last updated on 2017-12-06.
 
 Repos
 =====
